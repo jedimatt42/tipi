@@ -1,0 +1,14 @@
+[Unit]
+Description=TI-99/4A DSR Service (Docker emulation)
+After=network.target
+
+[Service]
+Type=simple
+User=tipi
+WorkingDirectory=/home/tipi/tipi/services
+ExecStart=/home/tipi/tipi/services/tipi.sh
+Restart=always
+StartLimitBurst=100
+
+[Install]
+WantedBy=multi-user.target

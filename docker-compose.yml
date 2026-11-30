@@ -1,0 +1,12 @@
+services:
+  tipi:
+    build:
+      context: .
+      args:
+        HOST_UID: "1000"
+        HOST_GID: "1000"
+    ports:
+      - "9901:9901"
+    restart: unless-stopped
+    volumes:
+      - /home/matthew/tipi_disk:/home/tipi/tipi_disk

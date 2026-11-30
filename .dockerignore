@@ -1,0 +1,8 @@
+.git
+**/ENV
+**/__pycache__
+build
+work
+.vscode
+.tipi_settings
+.cache

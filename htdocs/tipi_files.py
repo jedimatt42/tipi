@@ -243,7 +243,7 @@ def fileDisplayData(fileInfo):
     edit_link = ""
     conv_link = ""
     date = time.strftime(
-        "%b %d %Y %H:%M:%S", time.gmtime(os.path.getmtime(item_path))
+        "%b %d %Y %H:%M:%S", time.localtime(os.path.getmtime(item_path))
     )
 
     dlpath = item_path.replace(tipi_disk_base, "")
